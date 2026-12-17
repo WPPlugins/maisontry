@@ -1,0 +1,164 @@
+/* MaisonTry admin — WordPress-native, with a quiet brand touch. */
+.tryonme {
+  max-width: 920px;
+}
+
+.tryonme-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 20px;
+  color: #1c1a17;
+}
+
+.tryonme-header h1 {
+  margin: 0;
+  padding: 0;
+  font-family: 'Cormorant Garamond', Garamond, Georgia, serif;
+  font-size: 30px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+}
+
+.tryonme-tagline {
+  margin-left: 4px;
+  color: #6b645b;
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.tryonme-card {
+  margin: 0 0 20px;
+  padding: 20px 24px;
+  border: 1px solid #dcdcde;
+  border-radius: 4px;
+  background: #fff;
+}
+
+.tryonme-card h2 {
+  margin: 0 0 8px;
+  font-size: 16px;
+}
+
+.tryonme-card h2 + .tryonme-muted,
+.tryonme-card .form-table + h2 {
+  margin-top: 0;
+}
+
+.tryonme-card .form-table + h2 {
+  margin-top: 16px;
+}
+
+.tryonme-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.tryonme-muted {
+  color: #646970;
+}
+
+.tryonme-connect .button-hero {
+  margin-top: 8px;
+}
+
+.tryonme-manual {
+  margin-top: 16px;
+}
+
+.tryonme-manual summary {
+  cursor: pointer;
+  color: #2271b1;
+}
+
+.tryonme-manual form {
+  display: flex;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.tryonme-pill {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.tryonme-pill-ok {
+  background: #edf5ef;
+  color: #3d6b4c;
+}
+
+.tryonme-pill-warn {
+  background: #fcf3e3;
+  color: #8a5f14;
+}
+
+.tryonme-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 12px 0 16px;
+}
+
+.tryonme-stats div {
+  padding: 12px 14px;
+  border: 1px solid #f0f0f1;
+  border-radius: 4px;
+  background: #fafaf9;
+}
+
+.tryonme-stats dt {
+  color: #646970;
+  font-size: 12px;
+}
+
+.tryonme-stats dd {
+  margin: 2px 0 0;
+  font-size: 22px;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+
+.tryonme-alert {
+  padding: 8px 12px;
+  border-left: 3px solid #8a5f14;
+  background: #fcf9f2;
+}
+
+.tryonme-actions .button + .button {
+  margin-left: 6px;
+}
+
+.tryonme-inline-forms {
+  display: flex;
+  gap: 18px;
+  margin-top: 6px;
+}
+
+.tryonme-map {
+  max-width: 680px;
+}
+
+.tryonme-map select {
+  min-width: 300px;
+}
+
+.tryonme-footnote {
+  color: #646970;
+}
+
+@media (max-width: 782px) {
+  .tryonme-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .tryonme-map select {
+    min-width: 0;
+    width: 100%;
+  }
+}
